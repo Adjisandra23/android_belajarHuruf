@@ -1,0 +1,63 @@
+<resources>
+    <!--  ── System Colors (wajib ada) ─────────────────────────────────────────  -->
+    <color name="colorPrimary">#FF5E5E</color>
+    <color name="colorPrimaryDark">#E04444</color>
+    <color name="colorAccent">#FFD93D</color>
+    <!--  ── Game Background ───────────────────────────────────────────────────  -->
+    <!--  Background utama game: biru lembut yang menenangkan untuk anak  -->
+    <color name="bg_game">#EEF6FF</color>
+    <!--  ── Text Colors ───────────────────────────────────────────────────────  -->
+    <!--  Teks "LEVEL 1" di bagian atas  -->
+    <color name="text_level">#2B5CE6</color>
+    <!--  Teks instruksi "Susun kata berikut:"  -->
+    <color name="text_instruction">#6B7280</color>
+    <!--  Teks hint  -->
+    <color name="text_hint">#9CA3AF</color>
+    <!--  ── Slot Colors ───────────────────────────────────────────────────────  -->
+    <!--  Background slot kosong: putih dengan border biru  -->
+    <color name="slot_bg_empty">#FFFFFF</color>
+    <!--  Border slot kosong  -->
+    <color name="slot_border_empty">#93C5FD</color>
+    <!--  Background slot terisi: hijau lembut  -->
+    <color name="slot_bg_filled">#D1FAE5</color>
+    <!--  Border slot terisi: hijau cerah  -->
+    <color name="slot_border_filled">#34D399</color>
+    <!--  Teks di slot kosong: "_"  -->
+    <color name="slot_text_empty">#93C5FD</color>
+    <!--  Teks di slot terisi: huruf  -->
+    <color name="slot_text_filled">#065F46</color>
+    <!--  ── Letter Card Colors ────────────────────────────────────────────────  -->
+    <!--  Default card color (di-override via Java per kartu)  -->
+    <color name="card_default">#FF6B6B</color>
+    <!--  Teks huruf di dalam kartu  -->
+    <color name="letter_text">#FFFFFF</color>
+    <!--  ── Container Backgrounds ────────────────────────────────────────────  -->
+    <!--  Background area slot bagian atas  -->
+    <color name="slots_container_bg">#FFFFFF</color>
+    <!--  Background area huruf bagian bawah  -->
+    <color name="letters_container_bg">#FFFFFF</color>
+    <!--  ── Divider ───────────────────────────────────────────────────────────  -->
+    <color name="divider_color">#93C5FD</color>
+    <!--  ── Letter Colors (untuk kartu huruf) ────────────────────────────────  -->
+    <!--  Warna-warna cerah yang menarik untuk anak-anak  -->
+    <color name="letter_color_1">#FF6B6B</color>
+    <!--  Merah coral  -->
+    <color name="letter_color_2">#FF9F43</color>
+    <!--  Oranye  -->
+    <color name="letter_color_3">#FFD93D</color>
+    <!--  Kuning  -->
+    <color name="letter_color_4">#6BCB77</color>
+    <!--  Hijau  -->
+    <color name="letter_color_5">#4D96FF</color>
+    <!--  Biru  -->
+    <color name="letter_color_6">#FF6FC8</color>
+    <!--  Pink  -->
+    <color name="letter_color_7">#A78BFA</color>
+    <!--  Ungu  -->
+    <color name="letter_color_8">#34D399</color>
+    <!--  Hijau mint  -->
+    <color name="letter_color_9">#FB923C</color>
+    <!--  Oranye warm  -->
+    <color name="letter_color_10">#60A5FA</color>
+    <!--  Biru langit  -->
+</resources>

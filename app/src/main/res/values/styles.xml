@@ -1,0 +1,16 @@
+<resources>
+    <!--  Base application theme  -->
+    <style name="AppTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <!--  Warna primary dari palette game  -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+        <!--  Background window sesuai warna game  -->
+        <item name="android:windowBackground">@color/bg_game</item>
+        <!--  Sembunyikan action bar karena kita pakai custom layout  -->
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+        <!--  Status bar transparan agar layar terasa lebih lega  -->
+        <item name="android:statusBarColor">@color/colorPrimary</item>
+    </style>
+</resources>

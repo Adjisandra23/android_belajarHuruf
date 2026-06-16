@@ -1,0 +1,23 @@
+<resources>
+    <!--  Nama aplikasi  -->
+    <string name="app_name">Belajar Huruf</string>
+    <!--  ── UI Labels ──────────────────────────────────────────────────────────  -->
+    <string name="label_level">LEVEL %d</string>
+    <string name="label_instruction">Susun kata berikut:</string>
+    <string name="label_drag_hint">👆 Seret huruf ke kotak yang tepat!</string>
+    <!--  ── TTS Messages ───────────────────────────────────────────────────────  -->
+    <!--  Saat huruf berhasil dipasang: "Benar, ini huruf M"  -->
+    <string name="tts_correct">Benar, ini huruf %s</string>
+    <!--  Saat kata selesai: "Hebat! Kamu berhasil menyusun kata MAKAN"  -->
+    <string name="tts_word_complete">Hebat! Kamu berhasil menyusun kata %s</string>
+    <!--  Saat semua level selesai  -->
+    <string name="tts_all_complete">Selamat! Kamu sudah menyelesaikan semua level. Kamu hebat!</string>
+    <!--  ── Toast Messages ─────────────────────────────────────────────────────  -->
+    <string name="toast_all_complete">Selamat! Semua level selesai!</string>
+    <!--  ── Accessibility ──────────────────────────────────────────────────────  -->
+    <string name="content_desc_letter_card">Kartu huruf %s</string>
+    <string name="content_desc_slot_empty">Slot kosong %d</string>
+    <string name="content_desc_slot_filled">Slot %d terisi huruf %s</string>
+    <!--  ── Labels ─────────────────────────────────────────────────────────────  -->
+    <string name="label_complete">🎉 SELESAI! 🎉</string>
+</resources>

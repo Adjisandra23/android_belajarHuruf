@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    bg_slot.xml
+    Background untuk slot kosong (belum terisi huruf).
+
+    Tampilan: kotak putih dengan border biru putus-putus
+    untuk memberikan visual "area yang bisa diisi".
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Background putih bersih -->
+    <solid android:color="@color/slot_bg_empty" />
+
+    <!-- Rounded corners yang sama dengan kartu huruf agar konsisten -->
+    <corners android:radius="12dp" />
+
+    <!-- Border biru lembut sebagai visual slot kosong -->
+    <stroke
+        android:width="2dp"
+        android:color="@color/slot_border_empty"
+        android:dashWidth="6dp"
+        android:dashGap="3dp" />
+
+</shape>

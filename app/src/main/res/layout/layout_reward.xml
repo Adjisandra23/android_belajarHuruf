@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Overlay reward — ditampilkan di atas game saat kata selesai -->
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/reward_overlay"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#CC000000"
+    android:visibility="gone"
+    android:elevation="20dp">
+
+    <LinearLayout
+        android:layout_width="280dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:background="#FFFFFF"
+        android:padding="28dp">
+
+        <!-- Emoji besar -->
+        <TextView
+            android:id="@+id/tv_reward_emoji"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:text="🐱"
+            android:textSize="64sp"
+            android:gravity="center"
+            android:background="#FFF9C4"
+            android:padding="8dp" />
+
+        <!-- Kata yang berhasil disusun -->
+        <TextView
+            android:id="@+id/tv_reward_word"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="KUCING"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:textColor="#1A1A2E"
+            android:fontFamily="sans-serif-black"
+            android:layout_marginTop="16dp" />
+
+        <!-- Teks pujian acak -->
+        <TextView
+            android:id="@+id/tv_reward_praise"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Keren banget! 🎉"
+            android:textSize="18sp"
+            android:textColor="#FF6B6B"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginTop="8dp" />
+
+        <!-- Konfeti (dots animasi) -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="12dp">
+
+            <TextView android:layout_width="12dp" android:layout_height="12dp"
+                android:background="#FF6B6B" android:layout_margin="4dp" android:id="@+id/dot1"/>
+            <TextView android:layout_width="12dp" android:layout_height="12dp"
+                android:background="#FFD93D" android:layout_margin="4dp" android:id="@+id/dot2"/>
+            <TextView android:layout_width="12dp" android:layout_height="12dp"
+                android:background="#6BCB77" android:layout_margin="4dp" android:id="@+id/dot3"/>
+            <TextView android:layout_width="12dp" android:layout_height="12dp"
+                android:background="#4D96FF" android:layout_margin="4dp" android:id="@+id/dot4"/>
+            <TextView android:layout_width="12dp" android:layout_height="12dp"
+                android:background="#FF9FF3" android:layout_margin="4dp" android:id="@+id/dot5"/>
+        </LinearLayout>
+
+        <!-- Tombol lanjut -->
+        <TextView
+            android:id="@+id/btn_next_level"
+            android:layout_width="180dp"
+            android:layout_height="52dp"
+            android:text="Lanjut ▶"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:gravity="center"
+            android:background="#4D96FF"
+            android:layout_marginTop="20dp" />
+
+    </LinearLayout>
+
+</FrameLayout>

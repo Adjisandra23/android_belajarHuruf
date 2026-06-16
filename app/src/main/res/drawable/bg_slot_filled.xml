@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    bg_slot_filled.xml
+    Background untuk slot yang sudah terisi huruf dengan benar.
+
+    Tampilan: kotak hijau lembut dengan border hijau solid
+    sebagai visual "sudah terisi / benar".
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Background hijau lembut sebagai indikator sukses -->
+    <solid android:color="@color/slot_bg_filled" />
+
+    <!-- Rounded corners konsisten dengan slot kosong -->
+    <corners android:radius="12dp" />
+
+    <!-- Border hijau solid -->
+    <stroke
+        android:width="2dp"
+        android:color="@color/slot_border_filled" />
+
+</shape>
